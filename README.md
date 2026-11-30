@@ -7,6 +7,8 @@ Accountable is AI bookkeeping for startups: books kept by AI and closed every da
 
 Both plugins only connect to Accountable's own server, over OAuth with your Accountable account. They run nothing on your computer, have no hooks or scripts, and never move money. Every change is logged and can be undone.
 
+Guides: [best accounting software for multiple LLCs](https://accountable.im/guides/accounting-software-for-multiple-businesses), [how to connect Claude to your accounting software](https://accountable.im/guides/claude-for-accounting), [accounting MCP servers compared](https://accountable.im/guides/accounting-mcp-server) and [intercompany transactions with worked entries](https://accountable.im/guides/intercompany-transactions).
+
 Help: https://accountable.im/help/agents/agents-overview. Privacy: https://accountable.im/legal/privacy. Terms: https://accountable.im/legal/terms.
 
 Built from Accountable's main repository; changes here are overwritten by the next copy.
