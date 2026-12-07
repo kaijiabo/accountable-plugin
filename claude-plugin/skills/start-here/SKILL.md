@@ -20,6 +20,10 @@ Accountable keeps double-entry books for one or more companies. You run every pa
 2. `load_skill {name: "run-the-books"}` before your first change.
 3. An outside accountant with several clients: `read {action: "list_clients"}` shows each client's closed-through month, open questions, changes waiting and feed health.
 
+## Empty books and upgrading
+- When `list_companies` or any read returns `get_books_in` (`books_empty: true`), guide the person straight to bringing their books in using `tell_the_person`: show a brief sample from `sample_books` (cash, burn, categorized spend), share `link_bank_url` for US companies (Stripe's read-only window, about a minute), or invite them to attach a bank statement PDF/CSV right in the chat (best outside the US) or move from QuickBooks, Xero or Digits via `move_books_url`.
+- Reading books and bringing in statements or migrations work on Free (1 company, 100 categorized transactions/month). When the person asks to categorize, post entries or close a month on a read-only Free connection (`can_write: false`), explain plainly that Pro ($149/mo for 2 companies, 14-day free trial) unlocks automatic daily categorization and write actions with previews, approval rules and undo.
+
 ## Money and size
 - Money is `{amount_cents, amount: "−$480.00", currency: "USD"}`. Inputs take cents (`debit_cents: 125000` is $1,250.00).
 - Lists return a page and a `next_cursor`. Narrow with filters or `fields` when a response is large.

@@ -16,7 +16,8 @@ Categorize the way this company already does. Its rules and the categories peopl
 6. Messy bank text: `set_transaction_fields` with a clean `description` ("Figma" instead of "FIGMA* SUBSCRIPTION 4821"). For a whole vendor, load `clean-up-vendors`.
 7. A vendor that will repeat: pass `always: true`, or `create_rule`. A rule with `apply_to_existing: true` also recategorizes past rows in open months.
 8. Rules exist but rows are still uncategorized (a new rule, a late feed): `run_rules` runs every active rule over them. `apply_rule` runs one rule over past rows in open months; it keeps categories people set by hand unless `include_manual: true`.
-9. A rule that keeps choosing wrong: `update_rule` to fix its match or account, `active: false` to pause it, or `delete_rule`. Rows it already categorized keep their category.
+9. Checks the bank names only by number ("CHECK # 10406") have no vendor: they match only by amount. `get_transaction` lists the checks within $1.00 under `similar`; `categorize_transactions` with those ids moves them, `set_transaction_fields` gives them the payee's name, and `always: true` saves a rule for checks of that amount that also moves the open ones and names new ones. Never make a rule for every check.
+10. A rule that keeps choosing wrong: `update_rule` to fix its match or account, `active: false` to pause it, or `delete_rule`. Rows it already categorized keep their category.
 
 ## Rules
 - Rows in closed months change only through `change-a-closed-month`.

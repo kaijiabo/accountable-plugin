@@ -23,6 +23,7 @@ Accountable keeps double-entry books for one or more companies. In ChatGPT each 
 ### Companies
 - `list_companies`: List companies.
 - `get_company`: Get a company.
+- `create_company`: Create a company (previews first).
 
 ### Reports and analysis
 - `get_report`: Get a financial report.

@@ -19,6 +19,9 @@ Use a journal entry for accruals, reclassifications and corrections that no bank
 3. The result is `applied` with the `change_id` and the posted entry, or `pending_approval`.
 4. `get_entry {entry_id}` reads it back with its lines.
 
+## What never to post
+- An opening balance (a line on Opening Balance Equity) on a bank or card account that has its own feed. The feed already booked where the account starts, from the bank's balance, and the books follow the bank; a second opening counts it twice. When a statement disagrees with the feed, say both numbers to the person instead. The tool refuses it.
+
 ## What waits
 - Entries at or over the owner's limit ($5,000 unless the owner changed it) wait for an owner: you get `pending_approval` with an `approval_url`. Tell the person and check `get_proposal {proposal_id}` later.
 - Smaller entries apply at once under the default rules. The owner can require approval in Settings › Approval rules.

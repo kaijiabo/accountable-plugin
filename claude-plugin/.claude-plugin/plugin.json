@@ -1,8 +1,8 @@
 {
   "name": "accountable",
   "displayName": "Accountable",
-  "version": "1.0.0",
-  "description": "AI bookkeeping for startups: ask about cash, burn and runway, pull reports, categorize transactions, post entries and work the month's close. Every change is previewed, logged and can be undone.",
+  "version": "1.0.1",
+  "description": "AI bookkeeping for US LLCs, S corps and C corps (accountable.im, not accountable.eu): ask about cash, burn and runway, pull reports, categorize transactions, post entries and close the month with previews and undo. Start by asking Claude: Set up my company books in Accountable.",
   "author": {
     "name": "Circo, Inc.",
     "email": "support@accountable.im",
@@ -16,6 +16,8 @@
     "accounting",
     "bookkeeping",
     "finance",
+    "LLC",
+    "C corp",
     "startups",
     "profit and loss",
     "runway",

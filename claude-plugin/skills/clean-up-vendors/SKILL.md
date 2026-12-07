@@ -36,3 +36,4 @@ Bank text is messy: "AMAZON WEB SERVICES AWS.AMAZON.CO WA", "AWS EMEA" and "Amaz
   { "tool": "undo", "args": { "company": "Northwind Labs", "change_id": "{{step5.change_id}}", "idempotency_key": "{{uuid}}" }, "expect": { "path": "status", "equals": "applied" } }
 ]
 ```
+- One payee the bank writes with a new reference on every row ("Zelle payment to Hope Hare JPM99…", ACH deposits with their own trace): `rename_vendor` on one row's current name, or `merge_vendors` when the new name exists, renames every row the bank names that payee that still shows the bank's text, past ones too, and later ones arrive under the new name. After renaming one row with `set_transaction_fields`, `get_transaction` lists the payee's other open rows in `similar`.

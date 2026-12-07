@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "accountable",
-  "version": "1.0.0",
-  "description": "AI bookkeeping for startups: ask about cash, burn and runway, pull reports, categorize transactions, post entries and work the month's close. Every change is previewed, logged and can be undone.",
+  "version": "1.0.3",
+  "description": "AI bookkeeping for LLCs and C corps: ask about cash, burn and runway, pull reports, categorize transactions, post entries and work the month's close. Every change is previewed, logged and can be undone.",
   "author": {
     "name": "Circo, Inc.",
     "email": "support@accountable.im",
@@ -11,13 +11,23 @@
   "homepage": "https://accountable.im",
   "repository": "https://github.com/ShadowWalker2014/accountable-plugin",
   "license": "LicenseRef-Proprietary",
-  "keywords": ["accounting", "bookkeeping", "finance", "startups", "profit and loss", "runway", "close"],
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "finance",
+    "LLC",
+    "C corp",
+    "startups",
+    "profit and loss",
+    "runway",
+    "close"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Accountable",
-        "shortDescription": "AI Bookkeeping for Startups",
-        "longDescription": "Accountable is AI bookkeeping for startups and the founders who run more than one company: books kept by AI and closed every day. With this plugin, ChatGPT reads and keeps those books for you.\n\nWhat you can do:\n- Ask how a company is doing: cash, net burn, runway and revenue, from the live books.\n- Pull a profit and loss, balance sheet, cash flow or trial balance for any months or exact days, on a cash or accrual basis, and ask why a number changed.\n- See which transactions still need a category, categorize them the way the company already does, and save a rule so a vendor never asks again.\n- Read bills, invoices and who owes what, and check how this month's close is going.\n- Post a journal entry, comment on a record, label an alert or save a planning scenario.\n\nHow changes work: every change is previewed first and changes nothing until you confirm it. Each change is logged with your name and ChatGPT's, follows your role in that company (a viewer can read but not change), and can be undone. Closed months stay closed.\n\nWho it is for: founders and the finance people who work with them, on an Accountable account. Sign in with your Accountable account and choose which companies ChatGPT may open, and whether it may only read.\n\nLimitations: it never moves money. It records payments that already happened but cannot pay a bill, send a transfer or file taxes. Sending invoices, closing a month, imports and settings stay in Accountable's app. Free plans can read the books but not change them through ChatGPT.",
+        "shortDescription": "AI bookkeeping: LLCs & C corps",
+        "longDescription": "Accountable is AI bookkeeping for LLCs and C corps, including owners who run more than one company: books kept by AI and closed every day. With this plugin, ChatGPT reads and keeps those books for you.\n\nWhat you can do:\n- Ask how a company is doing: cash, net burn, runway and revenue, from the live books.\n- Pull a profit and loss, balance sheet, cash flow or trial balance for any months or exact days, on a cash or accrual basis, and ask why a number changed.\n- See which transactions still need a category, categorize them the way the company already does, and save a rule so a vendor never asks again.\n- Read bills, invoices and who owes what, and check how this month's close is going.\n- Post a journal entry, comment on a record, label an alert or save a planning scenario.\n\nHow changes work: every change is previewed first and changes nothing until you confirm it. Each change is logged with your name and ChatGPT's, follows your role in that company (a viewer can read but not change), and can be undone. Closed months stay closed.\n\nWho it is for: owners of US LLCs, S corps and C corps, with one company or many, and the bookkeepers and accountants who work with them, on an Accountable account. Sign in with your Accountable account and choose which companies ChatGPT may open, and whether it may only read.\n\nLimitations: it never moves money. It records payments that already happened but cannot pay a bill, send a transfer or file taxes. Sending invoices, closing a month, imports and settings stay in Accountable's app.",
         "developerName": "Circo, Inc.",
         "category": "Finance",
         "capabilities": [
@@ -94,12 +104,15 @@
             }
           ]
         },
+        "demo_recording_url": "https://accountable.im/media/accountable-chatgpt-demo.mp4",
         "commerce": false,
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "countries": ["US"],
-        "release_notes": "First release: read reports, metrics, transactions, bills, invoices and the close; categorize transactions, answer review questions, post journal entries, comment, label alerts and save planning scenarios, each previewed first and undoable."
+        "countries": [
+          "US"
+        ],
+        "release_notes": "Says who Accountable is for: owners of US LLCs, S corps and C corps, with one company or many. You can now set up a new company right in the chat. Accountable never moves money."
       }
     }
   }

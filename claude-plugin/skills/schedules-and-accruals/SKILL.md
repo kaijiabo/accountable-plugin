@@ -12,7 +12,7 @@ Cash books record a payment when money moves. Accrual books record it when it is
 2. Check one against its payment (`get {kind: "transaction"}`) and document. If it is right, `run {action: "accept_schedule_suggestion"}` (`preview` shows every entry first). If not (a one-off, already handled), `dismiss_schedule_suggestion` with a `reason`; `dont_ask_again` for a vendor that never needs one.
 
 ## Create one yourself
-- `create_schedule` with `kind`, `description`, `total_cents`, `start_month`, `months`, and the accounts. Fixed assets take an `asset_class` for the account and useful life.
+- `create_schedule` with `kind`, `description`, `total_cents`, `start_month`, `months`, and the accounts. Fixed assets take an `asset_class` for the account and useful life; a rental building is `residential_rental` (27.5 years) or `nonresidential_real` (39 years), at the building's cost without the land.
 - `create_accrual` for an expense incurred but not yet billed; it reverses on the 1st of the next month.
 - `create_recurring_accrual` for a cost billed late every month (payroll taxes, a contractor): each month end it books the accrual from the last payment, the 3-month average or a fixed amount.
 - `skip_schedule_month` moves a planned month to the end (a paused contract).
